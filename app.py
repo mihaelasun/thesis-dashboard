@@ -73,7 +73,7 @@ app.layout = dbc.Container([
                 className="text-center text-primary fw-bold mt-4 mb-0"),
         html.P("Master's Thesis Dashboard — Nastase Mihaela",
                className="text-center text-muted mb-0"),
-        html.P("Applied Data Analytics | ASE Bucharest 2025",
+        html.P("Applied Data Analytics | ASE Bucharest 2026",
                className="text-center text-muted small mb-3"),
         html.Hr()
     ])),
@@ -195,7 +195,7 @@ app.layout = dbc.Container([
     ], className="mb-4"),
 
     dbc.Row(dbc.Col(html.P(
-        "COVID-19 & Global Cargo | Applied Data Analytics | Nastase Mihaela | ASE Bucharest 2025",
+        "COVID-19 & Global Cargo | Applied Data Analytics | Nastase Mihaela | ASE Bucharest 2026",
         className="text-center text-muted small mt-2 mb-4"
     )))
 
